@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Project Management</h1>
+
+    <div class="add-project">
+        <input type="text" id="projectName" placeholder="Enter Project Name">
+        <button onclick="addProject()">Add Project</button>
+    </div>
+
+    <div id="projects"></div>
+
+    <hr>
+
+    <h2 id="currentProject">Select a Project</h2>
+
+    <div class="add-log">
+        <input type="text" id="logText" placeholder="Work Done">
+        <input type="date" id="logDate">
+        <input type="time" id="logTime">
+        <button onclick="addLog()">Add Log</button>
+    </div>
+
+    <div id="logs"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
